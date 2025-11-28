@@ -1,0 +1,1 @@
+# Colour_Extractor_Supported-.ai-.eps-.jpeg-.jpg-.pdf-.png-.svg-.webp-.tiff
